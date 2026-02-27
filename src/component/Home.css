@@ -1,0 +1,148 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 90px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    text-transform: lowercase;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #1e90ff;
+    border-bottom: 2px solid #1e90ff;
+    padding-bottom: 4px;
+}
+
+/* ===== HOME SECTION ===== */
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    min-height: 90vh;
+    padding: 0 10%;
+}
+
+.profile-img img {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 6px solid #1e90ff;
+    box-shadow: 0 0 25px #1e90ff;
+    transition: 0.4s;
+}
+
+.profile-img img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 40px #1e90ff;
+}
+
+.content {
+    max-width: 600px;
+}
+
+.changing-text {
+    color: #00aaff;
+    font-weight: bold;
+    display: inline-block;
+    position: relative;
+}
+
+@keyframes changetext {
+    0% {
+        content: "Freelancer";
+    }
+
+    33% {
+        content: "Developer";
+    }
+
+    66% {
+        content: "Designer";
+    }
+
+    100% {
+        content: "Freelancer";
+    }
+}
+
+.changing-text::after {
+    content: "Freelancer";
+    animation: changetext 6s infinite;
+}
+
+h1 {
+    font-size: 56px;
+    color: #1e90ff;
+    margin: 12px 0;
+}
+
+.description {
+    font-size: 18px;
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #1e90ff;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #007bff;
+    box-shadow: 0 0 20px #1e90ff;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 2px solid #1e90ff;
+}
+
+.btn.outline:hover {
+    background: #1e90ff;
+    color: #fff;
+}
+
+.social a {
+    color: #bbb;
+    font-size: 22px;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: #1e90ff;
+    transform: scale(1.3);
+}
